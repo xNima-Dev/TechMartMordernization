@@ -74,7 +74,7 @@
 
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/xNima-Dev/TechMartMordernization.git](https://github.com/xNima-Dev/TechMartMordernization.git)
+   git clone https://github.com/xNima-Dev/TechMartMordernization.git
 Database Setup:
 
 Create a MySQL Database named techmart_db.
@@ -94,11 +94,9 @@ cd TechMartMordernization
 mvn clean package
 Deploy the generated .war / .ear file to GlassFish 7.x Application Server.
 
-👨‍💻 Developer
+### 👨‍💻 Developer
 Nimsara Kavidu
-
 Enterprise Fullstack & Distributed Systems Engineer
-
-GitHub: @xNima-Dev
-
-LinkedIn: Nimsara Kavidu
+- GitHub: [@xNima-Dev](https://github.com/xNima-Dev)
+- LinkedIn: [Nimsara Kavidu](https://www.linkedin.com/in/nimsara-kavindhu-014ba7301)
+- 📧 nimsarakavindhu@gmail.com
